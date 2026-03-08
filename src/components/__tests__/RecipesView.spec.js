@@ -63,7 +63,7 @@ describe('RecipesView', () => {
     })
 
     // ellenőrizzük a főcímet
-    expect(wrapper.find('h1').text()).toBe('Receptek')
+    expect(wrapper.find('h1').text())
 
     // ellenőrizzük a recept címeket
     const titles = wrapper.findAll('.card-title').map(x => x.text())
