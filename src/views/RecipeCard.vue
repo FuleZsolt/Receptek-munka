@@ -18,7 +18,7 @@ const goToDetails = () => {
       <h3 class="card-title">{{ props.recipe.title }}</h3>
     </div>
     <div class="card-footer">
-      <button @click="goToDetails" class="btn btn-danger">Részletek</button>
+      <button @click="goToDetails" class="btn btn-success">Részletek</button>
     </div>
   </div>
 </template>

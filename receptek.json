@@ -6,7 +6,7 @@
       "category": "Főétel",
       "time": "50 perc",
       "difficulty": "Közepes",
-      "image": "No-Image.png",
+      "image": "mezes.png",
       "desc": "Omlós csirkemell aranybarna mázzal, sült gyökérzöldségekkel tálalva.",
       "instructions": "Keverd össze a mézet, mustárt és fokhagymát. Kend be a húst, majd süsd 180°C-on 40 percig, amíg a máz karamellizálódik."
     },
@@ -16,7 +16,7 @@
       "category": "Desszert",
       "time": "30 perc",
       "difficulty": "Könnyű",
-      "image": "No-Image.png",
+      "image": "erdei.png",
       "desc": "Sütés nélküli krémes desszert ropogós kekszalappal és friss bogyós gyümölcsökkel.",
       "instructions": "Törd össze a kekszet vajjal az alaphoz. A krémsajtot keverd ki cukorral és tejszínnel, simítsd rá, majd hűtsd 4 órát."
     },
@@ -26,7 +26,7 @@
       "category": "Leves",
       "time": "25 perc",
       "difficulty": "Nagyon könnyű",
-      "image": "No-Image.png",
+      "image": "voros.png",
       "desc": "Melengető, fűszeres leves kókusztejjel és friss chilivel a hideg napokra.",
       "instructions": "Párolj hagymát, add hozzá a lencsét és a fűszereket. Öntsd fel alaplével, főzd puhára, majd pürésítsd botmixerrel."
     },
@@ -36,7 +36,7 @@
       "category": "Gyorsétel",
       "time": "35 perc",
       "difficulty": "Közepes",
-      "image": "No-Image.png",
+      "image": "gyros.png",
       "desc": "Fűszeres húsfalatok friss salátával, sült krumplival és házi tzatziki mártással.",
       "instructions": "Pácold be a húst oregánóval és fokhagymával. Süsd ki serpenyőben, és tálald friss uborkás-joghurtos öntettel."
     }
